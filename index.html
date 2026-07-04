@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" class="dark">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -23,30 +24,52 @@
             }
         }
     </script>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <style>
-        body { background-color: #000; color: #fff; font-family: 'Inter', sans-serif; }
-        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+        body {
+            background-color: #000;
+            color: #fff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Outfit', sans-serif;
+        }
+
         .glass-panel {
             background: rgba(25, 25, 25, 0.6);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.05);
         }
+
         @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
         }
+
         .animate-scroll {
             animation: scroll 25s linear infinite;
             display: flex;
             width: fit-content;
         }
+
         .animate-scroll:hover {
             animation-play-state: paused;
         }
     </style>
 </head>
+
 <body class="antialiased selection:bg-white selection:text-black">
 
     <!-- NAVBAR -->
@@ -64,7 +87,9 @@
                     <a href="app_mercado_xr.html" class="hover:text-white transition-colors">Mercado</a>
                 </div>
                 <div>
-                    <a href="#budget" class="bg-white text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors">Contact Us</a>
+                    <a href="#budget"
+                        class="bg-white text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors">Contact
+                        Us</a>
                 </div>
             </div>
         </div>
@@ -78,22 +103,27 @@
                     Deep Tech Built For Reality.
                 </h1>
                 <p class="text-xl text-gray-400 mb-10 leading-relaxed font-light">
-                    Unify AR, VR, and Holography workflows into a structured, enterprise platform designed for reliability and performance.
+                    Unify AR, VR, and Holography workflows into a structured, enterprise platform designed for
+                    reliability and performance.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="#budget" class="bg-white text-black px-8 py-3.5 rounded-full text-base font-medium hover:bg-gray-200 transition-colors">
+                    <a href="#budget"
+                        class="bg-white text-black px-8 py-3.5 rounded-full text-base font-medium hover:bg-gray-200 transition-colors">
                         Calculate Budget
                     </a>
-                    <a href="#products" class="bg-transparent border border-white/20 text-white px-8 py-3.5 rounded-full text-base font-medium hover:bg-white/10 transition-colors">
+                    <a href="#products"
+                        class="bg-transparent border border-white/20 text-white px-8 py-3.5 rounded-full text-base font-medium hover:bg-white/10 transition-colors">
                         Explore Products
                     </a>
                 </div>
-                
+
 
             </div>
-            
+
             <div class="relative h-[700px] hidden lg:block scale-110 translate-x-10">
-                <img src="./vr_holo_hero_1782749920574.png" alt="Spatial Computing Hologram" class="absolute inset-0 w-full h-full object-cover rounded-3xl opacity-90 shadow-2xl" style="mask-image: linear-gradient(to left, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 60%, transparent 100%);">
+                <img src="./vr_holo_hero_1782749920574.png" alt="Spatial Computing Hologram"
+                    class="absolute inset-0 w-full h-full object-cover rounded-3xl opacity-90 shadow-2xl"
+                    style="mask-image: linear-gradient(to left, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 60%, transparent 100%);">
             </div>
         </div>
     </section>
@@ -103,33 +133,52 @@
         <div class="max-w-7xl mx-auto px-6 mb-12">
             <div class="text-center">
                 <h2 class="text-4xl font-bold tracking-tight mb-4">Confían en Nosotros</h2>
-                <p class="text-gray-400">Líderes de la industria que ya están transformando sus procesos con Aumenta Solutions.</p>
+                <p class="text-gray-400">Líderes de la industria que ya están transformando sus procesos con Aumenta
+                    Solutions.</p>
             </div>
         </div>
-        
+
         <div class="relative w-full overflow-hidden opacity-60 hover:opacity-80 transition-opacity duration-300">
             <!-- Fade Gradients -->
-            <div class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#050505] to-transparent z-10 pointer-events-none"></div>
-            <div class="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[#050505] to-transparent z-10 pointer-events-none"></div>
-            
+            <div
+                class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#050505] to-transparent z-10 pointer-events-none">
+            </div>
+            <div
+                class="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[#050505] to-transparent z-10 pointer-events-none">
+            </div>
+
             <div class="animate-scroll flex items-center gap-16 pr-16">
                 <!-- Set 1 -->
-                <img src="./clients/seat.svg" alt="SEAT" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/iveco.svg" alt="IVECO" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/nissan.svg" alt="NISSAN" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/microsoft.svg" alt="Microsoft" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/epson.svg" alt="Epson" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/spacex.svg" alt="SpaceX" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/jnj.svg" alt="Johnson & Johnson" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                
+                <img src="./clients/seat.svg" alt="SEAT"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/iveco.svg" alt="IVECO"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/nissan.svg" alt="NISSAN"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/microsoft.svg" alt="Microsoft"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/epson.svg" alt="Epson"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/spacex.svg" alt="SpaceX"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/jnj.svg" alt="Johnson & Johnson"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+
                 <!-- Set 2 (Duplicate for infinite scroll) -->
-                <img src="./clients/seat.svg" alt="SEAT" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/iveco.svg" alt="IVECO" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/nissan.svg" alt="NISSAN" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/microsoft.svg" alt="Microsoft" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/epson.svg" alt="Epson" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/spacex.svg" alt="SpaceX" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
-                <img src="./clients/jnj.svg" alt="Johnson & Johnson" class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/seat.svg" alt="SEAT"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/iveco.svg" alt="IVECO"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/nissan.svg" alt="NISSAN"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/microsoft.svg" alt="Microsoft"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/epson.svg" alt="Epson"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/spacex.svg" alt="SpaceX"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
+                <img src="./clients/jnj.svg" alt="Johnson & Johnson"
+                    class="h-10 w-auto max-w-[140px] object-contain brightness-0 invert hover:opacity-100 transition-opacity">
             </div>
         </div>
     </section>
@@ -142,18 +191,25 @@
                     <h2 class="text-3xl font-bold mb-6">The Immersive Shift</h2>
                     <h3 class="text-xl text-gray-400 mb-4">El Desafío de la Industria</h3>
                     <p class="text-gray-400 leading-relaxed mb-8">
-                        Las empresas modernas se enfrentan a procesos de formación costosos, mantenimientos complejos en remoto y la necesidad de visualizar datos críticos en tiempo real. Los métodos tradicionales ya no son suficientes para mantener la competitividad en un entorno digitalizado.
+                        Las empresas modernas se enfrentan a procesos de formación costosos, mantenimientos complejos en
+                        remoto y la necesidad de visualizar datos críticos en tiempo real. Los métodos tradicionales ya
+                        no son suficientes para mantener la competitividad en un entorno digitalizado.
                     </p>
                 </div>
                 <div class="glass-panel p-8 rounded-2xl">
                     <h3 class="text-xl font-bold mb-4">La Solución Aumenta</h3>
                     <p class="text-gray-400 leading-relaxed mb-6">
-                        Desarrollamos soluciones end-to-end de Realidad Extendida (XR) y Gemelos Digitales que reducen errores, aceleran la curva de aprendizaje y optimizan las operaciones críticas en sectores exigentes como la medicina y la industria pesada.
+                        Desarrollamos soluciones end-to-end de Realidad Extendida (XR) y Gemelos Digitales que reducen
+                        errores, aceleran la curva de aprendizaje y optimizan las operaciones críticas en sectores
+                        exigentes como la medicina y la industria pesada.
                     </p>
                     <ul class="space-y-3 text-sm text-gray-300">
-                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span> Reducción de costes operativos</li>
-                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span> Mejora en la retención del conocimiento</li>
-                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span> Intervenciones remotas en tiempo real</li>
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                            Reducción de costes operativos</li>
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                            Mejora en la retención del conocimiento</li>
+                        <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
+                            Intervenciones remotas en tiempo real</li>
                     </ul>
                 </div>
             </div>
@@ -167,66 +223,84 @@
                 <h2 class="text-3xl lg:text-4xl font-bold mb-4">Core Features</h2>
                 <p class="text-gray-400">Our suite of enterprise immersive products.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- PRODUCT 1 -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./vr_medical_bellvitge_1782753496826.png" class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
+                        <img src="./vr_medical_bellvitge_1782753496826.png"
+                            class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">Medical VR Simulators</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">High-fidelity virtual reality environments for surgical training, preoperative planning, and medical device familiarization.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">High-fidelity virtual reality environments for
+                            surgical training, preoperative planning, and medical device familiarization.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 2 -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./octopus_hologram_full_display_1782752724826.png" class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
+                        <img src="./octopus_hologram_full_display_1782752724826.png"
+                            class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">Holographic Displays</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Interactive 3D holographic projection systems for retail, marketing, and spatial data visualization without glasses.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">Interactive 3D holographic projection systems
+                            for retail, marketing, and spatial data visualization without glasses.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 3 -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./ar_industrial_quest3_1782753766587.png" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="./ar_industrial_quest3_1782753766587.png"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">Industrial AR Guidance</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Augmented reality overlays for complex assembly, remote assistance, and real-time machine diagnostics.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">Augmented reality overlays for complex
+                            assembly, remote assistance, and real-time machine diagnostics.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 4 (NEW) -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./prod_digital_twins_1782757447617.png" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="./prod_digital_twins_1782757447617.png"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">Digital Twins</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Real-time virtual replicas of physical assets, smart cities, and factories to monitor performance and predict failures.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">Real-time virtual replicas of physical assets,
+                            smart cities, and factories to monitor performance and predict failures.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 5 (NEW) -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./prod_interactive_marketing_1782757456790.png" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="./prod_interactive_marketing_1782757456790.png"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">Interactive Marketing</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Next-generation advertising campaigns powered by spatial computing to engage users with hyper-realistic 3D products.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">Next-generation advertising campaigns powered
+                            by spatial computing to engage users with hyper-realistic 3D products.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 6 (NEW) -->
-                <div class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
+                <div
+                    class="group rounded-2xl bg-black border border-white/5 hover:border-white/20 transition-all duration-500 overflow-hidden">
                     <div class="h-56 relative overflow-hidden bg-black">
-                        <img src="./prod_ai_environments_1782757466417.png" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                        <img src="./prod_ai_environments_1782757466417.png"
+                            class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
                         <h3 class="text-xl font-semibold mb-3">AI Environments</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Smart virtual spaces that adapt dynamically using artificial intelligence, ideal for spatial analytics and intelligent training.</p>
+                        <p class="text-sm text-gray-400 leading-relaxed">Smart virtual spaces that adapt dynamically
+                            using artificial intelligence, ideal for spatial analytics and intelligent training.</p>
                     </div>
                 </div>
             </div>
@@ -240,12 +314,13 @@
                 <h2 class="text-3xl lg:text-4xl font-bold mb-4">Industry Use Cases</h2>
                 <p class="text-gray-400">Proyectos destacados y casos de éxito reales.</p>
             </div>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <!-- UC 1 -->
                 <div class="glass-panel rounded-2xl overflow-hidden flex flex-col">
                     <div class="h-64 relative overflow-hidden bg-black">
-                        <img src="./vr_medical_bellvitge_1782753496826.png" class="absolute inset-0 w-full h-full object-contain">
+                        <img src="./vr_medical_bellvitge_1782753496826.png"
+                            class="absolute inset-0 w-full h-full object-contain">
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
@@ -254,11 +329,15 @@
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Formar a pacientes y personal médico en el uso complejo de máquinas de diálisis S3 requería tiempo intensivo de máquina física y conllevaba riesgos por uso inexperto.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Formar a pacientes y personal médico en el
+                                uso complejo de máquinas de diálisis S3 requería tiempo intensivo de máquina física y
+                                conllevaba riesgos por uso inexperto.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Desarrollamos un simulador en Realidad Virtual donde el usuario interactúa con un modelo 1:1 de la máquina, practicando todo el protocolo en un entorno seguro.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Desarrollamos un simulador en Realidad
+                                Virtual donde el usuario interactúa con un modelo 1:1 de la máquina, practicando todo el
+                                protocolo en un entorno seguro.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
@@ -274,7 +353,8 @@
                 <!-- UC 2 -->
                 <div class="glass-panel rounded-2xl overflow-hidden flex flex-col">
                     <div class="h-64 relative overflow-hidden bg-black">
-                        <img src="./ar_seat_hololens_1782754542998.png" class="absolute inset-0 w-full h-full object-cover">
+                        <img src="./ar_seat_hololens_1782754542998.png"
+                            class="absolute inset-0 w-full h-full object-cover">
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
@@ -283,11 +363,15 @@
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">La variabilidad en las líneas de ensamblaje automotriz y ferroviario generaba errores humanos costosos y una curva de aprendizaje lenta para nuevos operarios.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">La variabilidad en las líneas de ensamblaje
+                                automotriz y ferroviario generaba errores humanos costosos y una curva de aprendizaje
+                                lenta para nuevos operarios.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Implementación de Microsoft Hololens para superponer instrucciones holográficas paso a paso directamente sobre el motor o pieza física a ensamblar.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Implementación de Microsoft Hololens para
+                                superponer instrucciones holográficas paso a paso directamente sobre el motor o pieza
+                                física a ensamblar.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
@@ -312,11 +396,15 @@
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">El mantenimiento de infraestructuras críticas (plantas, turbinas eólicas) requería desplazamientos constantes de expertos para realizar inspecciones rutinarias.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">El mantenimiento de infraestructuras
+                                críticas (plantas, turbinas eólicas) requería desplazamientos constantes de expertos
+                                para realizar inspecciones rutinarias.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Gemelos digitales alimentados por IoT y monitorizados mediante Inteligencia Artificial, accesibles remotamente en entornos espaciales multi-usuario.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Gemelos digitales alimentados por IoT y
+                                monitorizados mediante Inteligencia Artificial, accesibles remotamente en entornos
+                                espaciales multi-usuario.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
@@ -332,7 +420,8 @@
                 <!-- UC 4 -->
                 <div class="glass-panel rounded-2xl overflow-hidden flex flex-col">
                     <div class="h-64 relative overflow-hidden bg-black">
-                        <img src="./octopus_hologram_full_display_1782752724826.png" class="absolute inset-0 w-full h-full object-contain">
+                        <img src="./octopus_hologram_full_display_1782752724826.png"
+                            class="absolute inset-0 w-full h-full object-contain">
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
@@ -341,11 +430,15 @@
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Mostrar catálogos de instrumental médico complejo de forma atractiva y detallada en ferias y exposiciones sin transportar prototipos físicos frágiles o costosos.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Mostrar catálogos de instrumental médico
+                                complejo de forma atractiva y detallada en ferias y exposiciones sin transportar
+                                prototipos físicos frágiles o costosos.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Despliegue de Displays Holográficos 3D a tamaño real donde los médicos pueden examinar los productos quirúrgicos desde cualquier ángulo sin gafas especiales.</p>
+                            <p class="text-gray-400 text-sm leading-relaxed">Despliegue de Displays Holográficos 3D a
+                                tamaño real donde los médicos pueden examinar los productos quirúrgicos desde cualquier
+                                ángulo sin gafas especiales.</p>
                         </div>
                         <div>
                             <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
@@ -365,17 +458,34 @@
     <section id="technology" class="py-24 bg-dark">
         <div class="max-w-7xl mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold mb-4">Tecnología</h2>
-            <p class="text-gray-400 mb-16 max-w-2xl mx-auto">Construimos sobre plataformas probadas, asegurando rendimiento, escalabilidad y compatibilidad cross-platform para despliegues empresariales.</p>
-            
+            <p class="text-gray-400 mb-16 max-w-2xl mx-auto">Construimos sobre plataformas probadas, asegurando
+                rendimiento, escalabilidad y compatibilidad cross-platform para despliegues empresariales.</p>
+
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">UNITY 3D</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">UNREAL ENGINE</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">META QUEST</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">HOLOLENS 2</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">WebXR</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">Azure Spatial</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">IoT Sensors</div>
-                <div class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">5G Networks</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    UNITY 3D</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    UNREAL ENGINE</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    META QUEST</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    HOLOLENS 2</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    WebXR</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    Azure Spatial</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    IoT Sensors</div>
+                <div
+                    class="glass-panel p-6 rounded-xl flex items-center justify-center font-bold text-white tracking-widest text-lg">
+                    5G Networks</div>
             </div>
         </div>
     </section>
@@ -383,21 +493,33 @@
     <!-- WHY AUMENTA SOLUTIONS (NEW) -->
     <section class="py-24 bg-black">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="glass-panel rounded-3xl p-12 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
+            <div
+                class="glass-panel rounded-3xl p-12 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2">
                     <h2 class="text-3xl font-bold mb-6">Why Aumenta Solutions?</h2>
                     <p class="text-gray-400 leading-relaxed mb-6">
-                        No somos solo desarrolladores; somos ingenieros y diseñadores de procesos enfocados en el ROI (Retorno de Inversión) de las empresas B2B. Llevamos la disrupción a entornos críticos asegurando estabilidad y seguridad.
+                        No somos solo desarrolladores; somos ingenieros y diseñadores de procesos enfocados en el ROI
+                        (Retorno de Inversión) de las empresas B2B. Llevamos la disrupción a entornos críticos
+                        asegurando estabilidad y seguridad.
                     </p>
                     <ul class="space-y-4 text-left text-sm text-white">
-                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span> Especialistas en industria médica y pesada.</li>
-                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span> Integración nativa con sistemas ERP y SCADA.</li>
-                        <li class="flex items-center gap-3"><span class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span> Modelado 3D CAD optimizado para bajo consumo GPU.</li>
+                        <li class="flex items-center gap-3"><span
+                                class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
+                            Especialistas en industria médica y pesada.</li>
+                        <li class="flex items-center gap-3"><span
+                                class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
+                            Integración nativa con sistemas ERP y SCADA.</li>
+                        <li class="flex items-center gap-3"><span
+                                class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
+                            Modelado 3D CAD optimizado para bajo consumo GPU.</li>
                     </ul>
                 </div>
                 <div class="lg:w-1/2 h-full flex items-center justify-center">
-                    <div class="w-full max-w-sm h-64 border border-white/10 rounded-2xl bg-white/5 relative overflow-hidden flex items-center justify-center">
-                        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIi8+PC9zdmc+')] opacity-20"></div>
+                    <div
+                        class="w-full max-w-sm h-64 border border-white/10 rounded-2xl bg-white/5 relative overflow-hidden flex items-center justify-center">
+                        <div
+                            class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMSIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjEpIi8+PC9zdmc+')] opacity-20">
+                        </div>
                         <img src="./assets/aumenta-logo.png" class="h-16 relative z-10 object-contain invert">
                     </div>
                 </div>
@@ -409,26 +531,34 @@
     <section id="budget" class="py-24 bg-dark">
         <div class="max-w-3xl mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold mb-4">Hablemos de tu Proyecto</h2>
-            <p class="text-gray-400 mb-12">Recibe un presupuesto detallado adaptado a las necesidades de tu industria.</p>
-            
+            <p class="text-gray-400 mb-12">Recibe un presupuesto detallado adaptado a las necesidades de tu industria.
+            </p>
+
             <form id="budgetForm" class="text-left space-y-6">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="space-y-2">
                         <label class="text-sm font-medium text-gray-300">Nombre completo</label>
-                        <input type="text" name="nombre" id="nombre" class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors" placeholder="Tu nombre" required>
+                        <input type="text" name="nombre" id="nombre"
+                            class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
+                            placeholder="Tu nombre" required>
                     </div>
                     <div class="space-y-2">
                         <label class="text-sm font-medium text-gray-300">Email profesional</label>
-                        <input type="email" name="email" id="email" class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors" placeholder="tu@empresa.com" required>
+                        <input type="email" name="email" id="email"
+                            class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
+                            placeholder="tu@empresa.com" required>
                     </div>
                 </div>
                 <div class="space-y-2">
                     <label class="text-sm font-medium text-gray-300">Empresa</label>
-                    <input type="text" name="empresa" id="empresa" class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors" placeholder="Nombre de tu empresa" required>
+                    <input type="text" name="empresa" id="empresa"
+                        class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
+                        placeholder="Nombre de tu empresa" required>
                 </div>
                 <div class="space-y-2">
                     <label class="text-sm font-medium text-gray-300">Solución de interés</label>
-                    <select class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors appearance-none">
+                    <select
+                        class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors appearance-none">
                         <option>Virtual Reality Training</option>
                         <option>Augmented Reality Guidance</option>
                         <option>Holographic Displays</option>
@@ -438,13 +568,18 @@
                 </div>
                 <div class="space-y-2">
                     <label class="text-sm font-medium text-gray-300">Descripción del proyecto</label>
-                    <textarea rows="4" class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors" placeholder="Explícanos brevemente tus objetivos técnicos y operativos..."></textarea>
+                    <textarea rows="4"
+                        class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
+                        placeholder="Explícanos brevemente tus objetivos técnicos y operativos..."></textarea>
                 </div>
                 <div class="flex items-center gap-3">
-                    <input type="checkbox" id="sendCopy" class="w-4 h-4 rounded border-white/10 bg-black accent-white text-black">
-                    <label for="sendCopy" class="text-sm text-gray-400">Deseo recibir una copia y estimación de presupuesto en mi email</label>
+                    <input type="checkbox" id="sendCopy"
+                        class="w-4 h-4 rounded border-white/10 bg-black accent-white text-black">
+                    <label for="sendCopy" class="text-sm text-gray-400">Deseo recibir una copia y estimación de
+                        presupuesto en mi email</label>
                 </div>
-                <button type="submit" class="w-full bg-white text-black rounded-lg px-4 py-3 font-medium hover:bg-gray-200 transition-colors mt-4">
+                <button type="submit"
+                    class="w-full bg-white text-black rounded-lg px-4 py-3 font-medium hover:bg-gray-200 transition-colors mt-4">
                     Solicitar Presupuesto
                 </button>
             </form>
@@ -489,8 +624,8 @@
                     },
                     body: JSON.stringify(data)
                 });
-                
-                if(response.ok) {
+
+                if (response.ok) {
                     alert('¡Solicitud enviada correctamente! Revisa tu correo (si marcaste la casilla) o te contactaremos en breve.');
                     e.target.reset();
                 } else {
@@ -540,4 +675,5 @@
         });
     </script>
 </body>
+
 </html>
