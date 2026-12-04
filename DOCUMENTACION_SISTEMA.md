@@ -1,6 +1,6 @@
-# Documentación del Sistema: Aumenta Solutions
+# Documentación del Sistema: ALteroids
 
-Este documento detalla la arquitectura, flujos de datos, conexiones y configuraciones de seguridad del portal web y el backend de automatización de Aumenta Solutions. Diseñado como manual de referencia para futuros mantenimientos.
+Este documento detalla la arquitectura, flujos de datos, conexiones y configuraciones de seguridad del portal web y el backend de automatización de ALteroids. Diseñado como manual de referencia para futuros mantenimientos.
 
 ---
 
@@ -37,7 +37,7 @@ Toda la lógica de negocio se gestiona a través de los flujos de n8n.
    - **Lógica:** Recibe el payload del HTML, utiliza **Google Gemini (PaLM)** para analizar la solicitud del lead, guarda un registro de los datos de forma estructurada y redacta un presupuesto adaptado al sector.
    - **Salida:** Envía un correo electrónico al cliente (y con copia opcional) a través del nodo de **Gmail**, y guarda un registro en **Google Sheets / Supabase**.
 
-2. **Chatbot Web Aumenta Solutions** (Asistente Virtual)
+2. **Chatbot Web ALteroids** (Asistente Virtual)
    - **Trigger:** Chat Trigger Webhook (`chatbot-aumenta/chat`).
    - **Lógica:** Interfaz conversacional conectada a la IA para responder preguntas frecuentes y ofrecer soporte en tiempo real en la web.
 

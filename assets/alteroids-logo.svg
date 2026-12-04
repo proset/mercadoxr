@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 96" fill="none">
+  <!-- Geometric AL / Asteroid-Delta Mark -->
+  <g fill="#000000">
+    <!-- Outer faceted A-delta -->
+    <path d="M44 10L6 86H24L44 44L64 86H82L44 10Z"/>
+    <!-- Inner orbital slash / L-wing -->
+    <path d="M35 66H69L75 78H29L35 66Z"/>
+    <!-- Asteroid orbit accent dot -->
+    <circle cx="78" cy="24" r="6"/>
+  </g>
+  <!-- Wordmark: ALteroids -->
+  <text x="104" y="65" fill="#000000" font-family="'Outfit', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.02em">ALteroids</text>
+</svg>
