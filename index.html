@@ -80,16 +80,21 @@
                     <img src="./assets/alteroids-logo.svg" alt="ALteroids" class="h-10 object-contain invert">
                 </a>
                 <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
-                    <a href="#the-shift" class="hover:text-white transition-colors">The Shift</a>
-                    <a href="#products" class="hover:text-white transition-colors">Products</a>
-                    <a href="#use-cases" class="hover:text-white transition-colors">Use Cases</a>
-                    <a href="#technology" class="hover:text-white transition-colors">Technology</a>
-                    <a href="app_mercado_xr.html" class="hover:text-white transition-colors">Mercado</a>
+                    <a href="#the-shift" data-i18n="nav_shift" class="hover:text-white transition-colors">El Cambio</a>
+                    <a href="#products" data-i18n="nav_products" class="hover:text-white transition-colors">Productos</a>
+                    <a href="#use-cases" data-i18n="nav_use_cases" class="hover:text-white transition-colors">Casos de Uso</a>
+                    <a href="#technology" data-i18n="nav_tech" class="hover:text-white transition-colors">Tecnología</a>
+                    <a href="app_mercado_xr.html" data-i18n="nav_market" class="hover:text-white transition-colors">Mercado</a>
                 </div>
-                <div>
-                    <a href="#budget"
-                        class="bg-white text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors">Contact
-                        Us</a>
+                <div class="flex items-center gap-3">
+                    <div class="flex items-center rounded-full border border-white/15 bg-white/5 p-0.5 text-xs font-semibold">
+                        <button type="button" id="lang-es" onclick="setLanguage('es')"
+                            class="px-2.5 py-1 rounded-full transition-colors bg-white text-black">ES</button>
+                        <button type="button" id="lang-en" onclick="setLanguage('en')"
+                            class="px-2.5 py-1 rounded-full transition-colors text-gray-400 hover:text-white">EN</button>
+                    </div>
+                    <a href="#budget" data-i18n="nav_contact"
+                        class="bg-white text-black px-6 py-2.5 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors">Contáctanos</a>
                 </div>
             </div>
         </div>
@@ -99,21 +104,20 @@
     <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
         <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10 w-full">
             <div class="max-w-2xl">
-                <h1 class="text-5xl lg:text-[5.5rem] font-semibold tracking-tight leading-[1.05] mb-6">
-                    Deep Tech Built For Reality.
+                <h1 data-i18n="hero_title" class="text-5xl lg:text-[5.5rem] font-semibold tracking-tight leading-[1.05] mb-6">
+                    Deep Tech Construida Para la Realidad.
                 </h1>
-                <p class="text-xl text-gray-400 mb-10 leading-relaxed font-light">
-                    Unify AR, VR, and Holography workflows into a structured, enterprise platform designed for
-                    reliability and performance.
+                <p data-i18n="hero_subtitle" class="text-xl text-gray-400 mb-10 leading-relaxed font-light">
+                    Unifica flujos de trabajo de AR, VR y Holografía en una plataforma empresarial estructurada, diseñada para ofrecer fiabilidad y rendimiento.
                 </p>
                 <div class="flex flex-wrap gap-4">
-                    <a href="#budget"
+                    <a href="#budget" data-i18n="hero_cta_budget"
                         class="bg-white text-black px-8 py-3.5 rounded-full text-base font-medium hover:bg-gray-200 transition-colors">
-                        Calculate Budget
+                        Calcular Presupuesto
                     </a>
-                    <a href="#products"
+                    <a href="#products" data-i18n="hero_cta_products"
                         class="bg-transparent border border-white/20 text-white px-8 py-3.5 rounded-full text-base font-medium hover:bg-white/10 transition-colors">
-                        Explore Products
+                        Explorar Productos
                     </a>
                 </div>
 
@@ -133,8 +137,8 @@
     <section class="py-16 bg-[#050505] border-t border-white/5 overflow-hidden">
         <div class="max-w-7xl mx-auto px-6 mb-12">
             <div class="text-center">
-                <h2 class="text-4xl font-bold tracking-tight mb-4">Confían en Nosotros</h2>
-                <p class="text-gray-400">Líderes de la industria que ya están transformando sus procesos con ALteroids.</p>
+                <h2 data-i18n="trusted_title" class="text-4xl font-bold tracking-tight mb-4">Confían en Nosotros</h2>
+                <p data-i18n="trusted_subtitle" class="text-gray-400">Líderes de la industria que ya están transformando sus procesos con ALteroids.</p>
             </div>
         </div>
 
@@ -188,28 +192,28 @@
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
                 <div>
-                    <h2 class="text-3xl font-bold mb-6">The Immersive Shift</h2>
-                    <h3 class="text-xl text-gray-400 mb-4">El Desafío de la Industria</h3>
-                    <p class="text-gray-400 leading-relaxed mb-8">
+                    <h2 data-i18n="shift_title" class="text-3xl font-bold mb-6">El Cambio Inmersivo</h2>
+                    <h3 data-i18n="shift_challenge_title" class="text-xl text-gray-400 mb-4">El Desafío de la Industria</h3>
+                    <p data-i18n="shift_challenge_desc" class="text-gray-400 leading-relaxed mb-8">
                         Las empresas modernas se enfrentan a procesos de formación costosos, mantenimientos complejos en
                         remoto y la necesidad de visualizar datos críticos en tiempo real. Los métodos tradicionales ya
                         no son suficientes para mantener la competitividad en un entorno digitalizado.
                     </p>
                 </div>
                 <div class="glass-panel p-8 rounded-2xl">
-                    <h3 class="text-xl font-bold mb-4">La Solución ALteroids</h3>
-                    <p class="text-gray-400 leading-relaxed mb-6">
+                    <h3 data-i18n="shift_solution_title" class="text-xl font-bold mb-4">La Solución ALteroids</h3>
+                    <p data-i18n="shift_solution_desc" class="text-gray-400 leading-relaxed mb-6">
                         Desarrollamos soluciones end-to-end de Realidad Extendida (XR) y Gemelos Digitales que reducen
                         errores, aceleran la curva de aprendizaje y optimizan las operaciones críticas en sectores
                         exigentes como la medicina y la industria pesada.
                     </p>
                     <ul class="space-y-3 text-sm text-gray-300">
                         <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
-                            Reducción de costes operativos</li>
+                            <span data-i18n="shift_b1">Reducción de costes operativos</span></li>
                         <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
-                            Mejora en la retención del conocimiento</li>
+                            <span data-i18n="shift_b2">Mejora en la retención del conocimiento</span></li>
                         <li class="flex items-center gap-3"><span class="w-1.5 h-1.5 rounded-full bg-white"></span>
-                            Intervenciones remotas en tiempo real</li>
+                            <span data-i18n="shift_b3">Intervenciones remotas en tiempo real</span></li>
                     </ul>
                 </div>
             </div>
@@ -220,8 +224,8 @@
     <section id="products" class="py-24 bg-dark">
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-16">
-                <h2 class="text-3xl lg:text-4xl font-bold mb-4">Core Features</h2>
-                <p class="text-gray-400">Our suite of enterprise immersive products.</p>
+                <h2 data-i18n="products_title" class="text-3xl lg:text-4xl font-bold mb-4">Productos Principales</h2>
+                <p data-i18n="products_subtitle" class="text-gray-400">Nuestra suite de productos inmersivos empresariales.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -233,9 +237,8 @@
                             class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">Medical VR Simulators</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">High-fidelity virtual reality environments for
-                            surgical training, preoperative planning, and medical device familiarization.</p>
+                        <h3 data-i18n="prod1_title" class="text-xl font-semibold mb-3">Simuladores VR Médicos</h3>
+                        <p data-i18n="prod1_desc" class="text-sm text-gray-400 leading-relaxed">Entornos de realidad virtual de alta fidelidad para formación quirúrgica, planificación preoperatoria y familiarización con dispositivos médicos.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 2 -->
@@ -246,9 +249,8 @@
                             class="absolute inset-0 w-full h-full object-contain bg-black group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">Holographic Displays</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Interactive 3D holographic projection systems
-                            for retail, marketing, and spatial data visualization without glasses.</p>
+                        <h3 data-i18n="prod2_title" class="text-xl font-semibold mb-3">Displays Holográficos</h3>
+                        <p data-i18n="prod2_desc" class="text-sm text-gray-400 leading-relaxed">Sistemas interactivos de proyección holográfica 3D para retail, marketing y visualización espacial de datos sin gafas.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 3 -->
@@ -259,9 +261,8 @@
                             class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">Industrial AR Guidance</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Augmented reality overlays for complex
-                            assembly, remote assistance, and real-time machine diagnostics.</p>
+                        <h3 data-i18n="prod3_title" class="text-xl font-semibold mb-3">Asistencia Industrial AR</h3>
+                        <p data-i18n="prod3_desc" class="text-sm text-gray-400 leading-relaxed">Superposiciones de realidad aumentada para ensamblaje complejo, asistencia remota y diagnóstico de maquinaria en tiempo real.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 4 (NEW) -->
@@ -272,9 +273,8 @@
                             class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">Digital Twins</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Real-time virtual replicas of physical assets,
-                            smart cities, and factories to monitor performance and predict failures.</p>
+                        <h3 data-i18n="prod4_title" class="text-xl font-semibold mb-3">Gemelos Digitales</h3>
+                        <p data-i18n="prod4_desc" class="text-sm text-gray-400 leading-relaxed">Réplicas virtuales en tiempo real de activos físicos, ciudades inteligentes y fábricas para monitorizar el rendimiento y predecir fallos.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 5 (NEW) -->
@@ -285,9 +285,8 @@
                             class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">Interactive Marketing</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Next-generation advertising campaigns powered
-                            by spatial computing to engage users with hyper-realistic 3D products.</p>
+                        <h3 data-i18n="prod5_title" class="text-xl font-semibold mb-3">Marketing Interactivo</h3>
+                        <p data-i18n="prod5_desc" class="text-sm text-gray-400 leading-relaxed">Campañas publicitarias de nueva generación impulsadas por computación espacial para conectar con los usuarios mediante productos 3D hiperrealistas.</p>
                     </div>
                 </div>
                 <!-- PRODUCT 6 (NEW) -->
@@ -298,9 +297,8 @@
                             class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
                     <div class="p-8">
-                        <h3 class="text-xl font-semibold mb-3">AI Environments</h3>
-                        <p class="text-sm text-gray-400 leading-relaxed">Smart virtual spaces that adapt dynamically
-                            using artificial intelligence, ideal for spatial analytics and intelligent training.</p>
+                        <h3 data-i18n="prod6_title" class="text-xl font-semibold mb-3">Entornos con IA</h3>
+                        <p data-i18n="prod6_desc" class="text-sm text-gray-400 leading-relaxed">Espacios virtuales inteligentes que se adaptan dinámicamente mediante inteligencia artificial, ideales para analítica espacial y formación avanzada.</p>
                     </div>
                 </div>
             </div>
@@ -311,8 +309,8 @@
     <section id="use-cases" class="py-24 bg-black">
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-16">
-                <h2 class="text-3xl lg:text-4xl font-bold mb-4">Industry Use Cases</h2>
-                <p class="text-gray-400">Proyectos destacados y casos de éxito reales.</p>
+                <h2 data-i18n="uc_title" class="text-3xl lg:text-4xl font-bold mb-4">Casos de Uso</h2>
+                <p data-i18n="uc_subtitle" class="text-gray-400">Proyectos destacados y casos de éxito reales.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -324,27 +322,27 @@
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
-                            <h3 class="text-2xl font-bold mb-1">Virtual Dialysis & Surgical Planning</h3>
+                            <h3 data-i18n="uc1_title" class="text-2xl font-bold mb-1">Diálisis Virtual y Planificación Quirúrgica</h3>
                             <p class="text-sm text-gray-400">Hospital de Bellvitge</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Formar a pacientes y personal médico en el
+                            <h4 data-i18n="uc_challenge_label" class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
+                            <p data-i18n="uc1_challenge" class="text-gray-400 text-sm leading-relaxed">Formar a pacientes y personal médico en el
                                 uso complejo de máquinas de diálisis S3 requería tiempo intensivo de máquina física y
                                 conllevaba riesgos por uso inexperto.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Desarrollamos un simulador en Realidad
+                            <h4 data-i18n="uc_solution_label" class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
+                            <p data-i18n="uc1_solution" class="text-gray-400 text-sm leading-relaxed">Desarrollamos un simulador en Realidad
                                 Virtual donde el usuario interactúa con un modelo 1:1 de la máquina, practicando todo el
                                 protocolo en un entorno seguro.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
+                            <h4 data-i18n="uc_benefits_label" class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
                             <ul class="text-gray-400 text-sm space-y-1">
-                                <li>• Reducción del 40% en tiempo de capacitación.</li>
-                                <li>• Cero riesgo para el paciente o equipo.</li>
-                                <li>• Accesibilidad 24/7 con gafas VR standalone.</li>
+                                <li data-i18n="uc1_b1">• Reducción del 40% en tiempo de capacitación.</li>
+                                <li data-i18n="uc1_b2">• Cero riesgo para el paciente o equipo.</li>
+                                <li data-i18n="uc1_b3">• Accesibilidad 24/7 con gafas VR standalone.</li>
                             </ul>
                         </div>
                     </div>
@@ -358,27 +356,27 @@
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
-                            <h3 class="text-2xl font-bold mb-1">AR Training & Assembly</h3>
+                            <h3 data-i18n="uc2_title" class="text-2xl font-bold mb-1">Formación y Ensamblaje AR</h3>
                             <p class="text-sm text-gray-400">SEAT & Alstom</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">La variabilidad en las líneas de ensamblaje
+                            <h4 data-i18n="uc_challenge_label" class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
+                            <p data-i18n="uc2_challenge" class="text-gray-400 text-sm leading-relaxed">La variabilidad en las líneas de ensamblaje
                                 automotriz y ferroviario generaba errores humanos costosos y una curva de aprendizaje
                                 lenta para nuevos operarios.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Implementación de Microsoft Hololens para
+                            <h4 data-i18n="uc_solution_label" class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
+                            <p data-i18n="uc2_solution" class="text-gray-400 text-sm leading-relaxed">Implementación de Microsoft Hololens para
                                 superponer instrucciones holográficas paso a paso directamente sobre el motor o pieza
                                 física a ensamblar.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
+                            <h4 data-i18n="uc_benefits_label" class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
                             <ul class="text-gray-400 text-sm space-y-1">
-                                <li>• Disminución drástica de errores de ensamblaje.</li>
-                                <li>• Manos libres operativas durante toda la jornada.</li>
-                                <li>• Trazabilidad y validación automática.</li>
+                                <li data-i18n="uc2_b1">• Disminución drástica de errores de ensamblaje.</li>
+                                <li data-i18n="uc2_b2">• Manos libres operativas durante toda la jornada.</li>
+                                <li data-i18n="uc2_b3">• Trazabilidad y validación automática.</li>
                             </ul>
                         </div>
                     </div>
@@ -391,27 +389,27 @@
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
-                            <h3 class="text-2xl font-bold mb-1">AI Remote Monitoring</h3>
+                            <h3 data-i18n="uc3_title" class="text-2xl font-bold mb-1">Monitorización Remota con IA</h3>
                             <p class="text-sm text-gray-400">Isfoc</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">El mantenimiento de infraestructuras
+                            <h4 data-i18n="uc_challenge_label" class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
+                            <p data-i18n="uc3_challenge" class="text-gray-400 text-sm leading-relaxed">El mantenimiento de infraestructuras
                                 críticas (plantas, turbinas eólicas) requería desplazamientos constantes de expertos
                                 para realizar inspecciones rutinarias.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Gemelos digitales alimentados por IoT y
+                            <h4 data-i18n="uc_solution_label" class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
+                            <p data-i18n="uc3_solution" class="text-gray-400 text-sm leading-relaxed">Gemelos digitales alimentados por IoT y
                                 monitorizados mediante Inteligencia Artificial, accesibles remotamente en entornos
                                 espaciales multi-usuario.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
+                            <h4 data-i18n="uc_benefits_label" class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
                             <ul class="text-gray-400 text-sm space-y-1">
-                                <li>• Mantenimiento predictivo automatizado.</li>
-                                <li>• Ahorro drástico en desplazamientos y dietas.</li>
-                                <li>• Detección temprana de fallos estructurales.</li>
+                                <li data-i18n="uc3_b1">• Mantenimiento predictivo automatizado.</li>
+                                <li data-i18n="uc3_b2">• Ahorro drástico en desplazamientos y dietas.</li>
+                                <li data-i18n="uc3_b3">• Detección temprana de fallos estructurales.</li>
                             </ul>
                         </div>
                     </div>
@@ -425,27 +423,27 @@
                     </div>
                     <div class="p-8 space-y-6 flex-1 bg-[#191919]/60">
                         <div class="border-b border-white/10 pb-4">
-                            <h3 class="text-2xl font-bold mb-1">Holographic Advertising</h3>
+                            <h3 data-i18n="uc4_title" class="text-2xl font-bold mb-1">Publicidad Holográfica</h3>
                             <p class="text-sm text-gray-400">Ethicon J&J</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Mostrar catálogos de instrumental médico
+                            <h4 data-i18n="uc_challenge_label" class="text-white font-semibold text-sm uppercase mb-2">El Desafío</h4>
+                            <p data-i18n="uc4_challenge" class="text-gray-400 text-sm leading-relaxed">Mostrar catálogos de instrumental médico
                                 complejo de forma atractiva y detallada en ferias y exposiciones sin transportar
                                 prototipos físicos frágiles o costosos.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
-                            <p class="text-gray-400 text-sm leading-relaxed">Despliegue de Displays Holográficos 3D a
+                            <h4 data-i18n="uc_solution_label" class="text-white font-semibold text-sm uppercase mb-2">Nuestra Solución</h4>
+                            <p data-i18n="uc4_solution" class="text-gray-400 text-sm leading-relaxed">Despliegue de Displays Holográficos 3D a
                                 tamaño real donde los médicos pueden examinar los productos quirúrgicos desde cualquier
                                 ángulo sin gafas especiales.</p>
                         </div>
                         <div>
-                            <h4 class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
+                            <h4 data-i18n="uc_benefits_label" class="text-white font-semibold text-sm uppercase mb-2">Beneficios Clave</h4>
                             <ul class="text-gray-400 text-sm space-y-1">
-                                <li>• Efecto "Wow" asegurado en stands y eventos.</li>
-                                <li>• Escalabilidad total de catálogo digital.</li>
-                                <li>• Visualización hiperrealista sin periféricos wearables.</li>
+                                <li data-i18n="uc4_b1">• Efecto "Wow" asegurado en stands y eventos.</li>
+                                <li data-i18n="uc4_b2">• Escalabilidad total de catálogo digital.</li>
+                                <li data-i18n="uc4_b3">• Visualización hiperrealista sin periféricos wearables.</li>
                             </ul>
                         </div>
                     </div>
@@ -457,8 +455,8 @@
     <!-- TECHNOLOGY SECTION (NEW) -->
     <section id="technology" class="py-24 bg-dark">
         <div class="max-w-7xl mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold mb-4">Tecnología</h2>
-            <p class="text-gray-400 mb-16 max-w-2xl mx-auto">Construimos sobre plataformas probadas, asegurando
+            <h2 data-i18n="tech_title" class="text-3xl font-bold mb-4">Tecnología</h2>
+            <p data-i18n="tech_subtitle" class="text-gray-400 mb-16 max-w-2xl mx-auto">Construimos sobre plataformas probadas, asegurando
                 rendimiento, escalabilidad y compatibilidad cross-platform para despliegues empresariales.</p>
 
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
@@ -496,8 +494,8 @@
             <div
                 class="glass-panel rounded-3xl p-12 text-center lg:text-left flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2">
-                    <h2 class="text-3xl font-bold mb-6">Why ALteroids?</h2>
-                    <p class="text-gray-400 leading-relaxed mb-6">
+                    <h2 data-i18n="why_title" class="text-3xl font-bold mb-6">¿Por qué ALteroids?</h2>
+                    <p data-i18n="why_desc" class="text-gray-400 leading-relaxed mb-6">
                         No somos solo desarrolladores; somos ingenieros y diseñadores de procesos enfocados en el ROI
                         (Retorno de Inversión) de las empresas B2B. Llevamos la disrupción a entornos críticos
                         asegurando estabilidad y seguridad.
@@ -505,13 +503,13 @@
                     <ul class="space-y-4 text-left text-sm text-white">
                         <li class="flex items-center gap-3"><span
                                 class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
-                            Especialistas en industria médica y pesada.</li>
+                            <span data-i18n="why_b1">Especialistas en industria médica y pesada.</span></li>
                         <li class="flex items-center gap-3"><span
                                 class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
-                            Integración nativa con sistemas ERP y SCADA.</li>
+                            <span data-i18n="why_b2">Integración nativa con sistemas ERP y SCADA.</span></li>
                         <li class="flex items-center gap-3"><span
                                 class="w-6 h-6 rounded-full bg-white/10 flex items-center justify-center text-xs">✓</span>
-                            Modelado 3D CAD optimizado para bajo consumo GPU.</li>
+                            <span data-i18n="why_b3">Modelado 3D CAD optimizado para bajo consumo GPU.</span></li>
                     </ul>
                 </div>
                 <div class="lg:w-1/2 h-full flex items-center justify-center">
@@ -530,55 +528,55 @@
     <!-- BUDGET FORM -->
     <section id="budget" class="py-24 bg-dark">
         <div class="max-w-3xl mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold mb-4">Hablemos de tu Proyecto</h2>
-            <p class="text-gray-400 mb-12">Recibe un presupuesto detallado adaptado a las necesidades de tu industria.
+            <h2 data-i18n="budget_title" class="text-3xl font-bold mb-4">Hablemos de tu Proyecto</h2>
+            <p data-i18n="budget_subtitle" class="text-gray-400 mb-12">Recibe un presupuesto detallado adaptado a las necesidades de tu industria.
             </p>
 
             <form id="budgetForm" class="text-left space-y-6">
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <div class="space-y-2">
-                        <label class="text-sm font-medium text-gray-300">Nombre completo</label>
-                        <input type="text" name="nombre" id="nombre"
+                        <label data-i18n="form_name" class="text-sm font-medium text-gray-300">Nombre completo</label>
+                        <input type="text" name="nombre" id="nombre" data-i18n-placeholder="form_name_ph"
                             class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
                             placeholder="Tu nombre" required>
                     </div>
                     <div class="space-y-2">
-                        <label class="text-sm font-medium text-gray-300">Email profesional</label>
-                        <input type="email" name="email" id="email"
+                        <label data-i18n="form_email" class="text-sm font-medium text-gray-300">Email profesional</label>
+                        <input type="email" name="email" id="email" data-i18n-placeholder="form_email_ph"
                             class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
                             placeholder="tu@empresa.com" required>
                     </div>
                 </div>
                 <div class="space-y-2">
-                    <label class="text-sm font-medium text-gray-300">Empresa</label>
-                    <input type="text" name="empresa" id="empresa"
+                    <label data-i18n="form_company" class="text-sm font-medium text-gray-300">Empresa</label>
+                    <input type="text" name="empresa" id="empresa" data-i18n-placeholder="form_company_ph"
                         class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
                         placeholder="Nombre de tu empresa" required>
                 </div>
                 <div class="space-y-2">
-                    <label class="text-sm font-medium text-gray-300">Solución de interés</label>
+                    <label data-i18n="form_solution" class="text-sm font-medium text-gray-300">Solución de interés</label>
                     <select
                         class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors appearance-none">
-                        <option>Virtual Reality Training</option>
-                        <option>Augmented Reality Guidance</option>
-                        <option>Holographic Displays</option>
-                        <option>Digital Twins</option>
-                        <option>Other</option>
+                        <option data-i18n="opt_vr" value="Virtual Reality Training">Formación en Realidad Virtual</option>
+                        <option data-i18n="opt_ar" value="Augmented Reality Guidance">Asistencia en Realidad Aumentada</option>
+                        <option data-i18n="opt_holo" value="Holographic Displays">Displays Holográficos</option>
+                        <option data-i18n="opt_dt" value="Digital Twins">Gemelos Digitales</option>
+                        <option data-i18n="opt_other" value="Other">Otro</option>
                     </select>
                 </div>
                 <div class="space-y-2">
-                    <label class="text-sm font-medium text-gray-300">Descripción del proyecto</label>
-                    <textarea rows="4"
+                    <label data-i18n="form_desc" class="text-sm font-medium text-gray-300">Descripción del proyecto</label>
+                    <textarea rows="4" data-i18n-placeholder="form_desc_ph"
                         class="w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-white/30 transition-colors"
                         placeholder="Explícanos brevemente tus objetivos técnicos y operativos..."></textarea>
                 </div>
                 <div class="flex items-center gap-3">
                     <input type="checkbox" id="sendCopy"
                         class="w-4 h-4 rounded border-white/10 bg-black accent-white text-black">
-                    <label for="sendCopy" class="text-sm text-gray-400">Deseo recibir una copia y estimación de
+                    <label for="sendCopy" data-i18n="form_copy" class="text-sm text-gray-400">Deseo recibir una copia y estimación de
                         presupuesto en mi email</label>
                 </div>
-                <button type="submit"
+                <button type="submit" data-i18n="form_submit"
                     class="w-full bg-white text-black rounded-lg px-4 py-3 font-medium hover:bg-gray-200 transition-colors mt-4">
                     Solicitar Presupuesto
                 </button>
@@ -593,18 +591,245 @@
                 <img src="./assets/alteroids-logo.svg" alt="ALteroids" class="h-8 object-contain invert">
             </div>
             <div class="text-sm text-gray-600">
-                <p>© 2026 ALteroids. Todos los derechos reservados.</p>
+                <p data-i18n="footer_rights">© 2026 ALteroids. Todos los derechos reservados.</p>
             </div>
         </div>
     </footer>
+
+    <!-- Language Switcher (ES / EN) -->
+    <script>
+        const translations = {
+            es: {
+                page_title: 'ALteroids | Deep Tech y Realidad Inmersiva',
+                nav_shift: 'El Cambio',
+                nav_products: 'Productos',
+                nav_use_cases: 'Casos de Uso',
+                nav_tech: 'Tecnología',
+                nav_market: 'Mercado',
+                nav_contact: 'Contáctanos',
+                hero_title: 'Deep Tech Construida Para la Realidad.',
+                hero_subtitle: 'Unifica flujos de trabajo de AR, VR y Holografía en una plataforma empresarial estructurada, diseñada para ofrecer fiabilidad y rendimiento.',
+                hero_cta_budget: 'Calcular Presupuesto',
+                hero_cta_products: 'Explorar Productos',
+                trusted_title: 'Confían en Nosotros',
+                trusted_subtitle: 'Líderes de la industria que ya están transformando sus procesos con ALteroids.',
+                shift_title: 'El Cambio Inmersivo',
+                shift_challenge_title: 'El Desafío de la Industria',
+                shift_challenge_desc: 'Las empresas modernas se enfrentan a procesos de formación costosos, mantenimientos complejos en remoto y la necesidad de visualizar datos críticos en tiempo real. Los métodos tradicionales ya no son suficientes para mantener la competitividad en un entorno digitalizado.',
+                shift_solution_title: 'La Solución ALteroids',
+                shift_solution_desc: 'Desarrollamos soluciones end-to-end de Realidad Extendida (XR) y Gemelos Digitales que reducen errores, aceleran la curva de aprendizaje y optimizan las operaciones críticas en sectores exigentes como la medicina y la industria pesada.',
+                shift_b1: 'Reducción de costes operativos',
+                shift_b2: 'Mejora en la retención del conocimiento',
+                shift_b3: 'Intervenciones remotas en tiempo real',
+                products_title: 'Productos Principales',
+                products_subtitle: 'Nuestra suite de productos inmersivos empresariales.',
+                prod1_title: 'Simuladores VR Médicos',
+                prod1_desc: 'Entornos de realidad virtual de alta fidelidad para formación quirúrgica, planificación preoperatoria y familiarización con dispositivos médicos.',
+                prod2_title: 'Displays Holográficos',
+                prod2_desc: 'Sistemas interactivos de proyección holográfica 3D para retail, marketing y visualización espacial de datos sin gafas.',
+                prod3_title: 'Asistencia Industrial AR',
+                prod3_desc: 'Superposiciones de realidad aumentada para ensamblaje complejo, asistencia remota y diagnóstico de maquinaria en tiempo real.',
+                prod4_title: 'Gemelos Digitales',
+                prod4_desc: 'Réplicas virtuales en tiempo real de activos físicos, ciudades inteligentes y fábricas para monitorizar el rendimiento y predecir fallos.',
+                prod5_title: 'Marketing Interactivo',
+                prod5_desc: 'Campañas publicitarias de nueva generación impulsadas por computación espacial para conectar con los usuarios mediante productos 3D hiperrealistas.',
+                prod6_title: 'Entornos con IA',
+                prod6_desc: 'Espacios virtuales inteligentes que se adaptan dinámicamente mediante inteligencia artificial, ideales para analítica espacial y formación avanzada.',
+                uc_title: 'Casos de Uso',
+                uc_subtitle: 'Proyectos destacados y casos de éxito reales.',
+                uc_challenge_label: 'El Desafío',
+                uc_solution_label: 'Nuestra Solución',
+                uc_benefits_label: 'Beneficios Clave',
+                uc1_title: 'Diálisis Virtual y Planificación Quirúrgica',
+                uc1_challenge: 'Formar a pacientes y personal médico en el uso complejo de máquinas de diálisis S3 requería tiempo intensivo de máquina física y conllevaba riesgos por uso inexperto.',
+                uc1_solution: 'Desarrollamos un simulador en Realidad Virtual donde el usuario interactúa con un modelo 1:1 de la máquina, practicando todo el protocolo en un entorno seguro.',
+                uc1_b1: '• Reducción del 40% en tiempo de capacitación.',
+                uc1_b2: '• Cero riesgo para el paciente o equipo.',
+                uc1_b3: '• Accesibilidad 24/7 con gafas VR standalone.',
+                uc2_title: 'Formación y Ensamblaje AR',
+                uc2_challenge: 'La variabilidad en las líneas de ensamblaje automotriz y ferroviario generaba errores humanos costosos y una curva de aprendizaje lenta para nuevos operarios.',
+                uc2_solution: 'Implementación de Microsoft Hololens para superponer instrucciones holográficas paso a paso directamente sobre el motor o pieza física a ensamblar.',
+                uc2_b1: '• Disminución drástica de errores de ensamblaje.',
+                uc2_b2: '• Manos libres operativas durante toda la jornada.',
+                uc2_b3: '• Trazabilidad y validación automática.',
+                uc3_title: 'Monitorización Remota con IA',
+                uc3_challenge: 'El mantenimiento de infraestructuras críticas (plantas, turbinas eólicas) requería desplazamientos constantes de expertos para realizar inspecciones rutinarias.',
+                uc3_solution: 'Gemelos digitales alimentados por IoT y monitorizados mediante Inteligencia Artificial, accesibles remotamente en entornos espaciales multi-usuario.',
+                uc3_b1: '• Mantenimiento predictivo automatizado.',
+                uc3_b2: '• Ahorro drástico en desplazamientos y dietas.',
+                uc3_b3: '• Detección temprana de fallos estructurales.',
+                uc4_title: 'Publicidad Holográfica',
+                uc4_challenge: 'Mostrar catálogos de instrumental médico complejo de forma atractiva y detallada en ferias y exposiciones sin transportar prototipos físicos frágiles o costosos.',
+                uc4_solution: 'Despliegue de Displays Holográficos 3D a tamaño real donde los médicos pueden examinar los productos quirúrgicos desde cualquier ángulo sin gafas especiales.',
+                uc4_b1: '• Efecto "Wow" asegurado en stands y eventos.',
+                uc4_b2: '• Escalabilidad total de catálogo digital.',
+                uc4_b3: '• Visualización hiperrealista sin periféricos wearables.',
+                tech_title: 'Tecnología',
+                tech_subtitle: 'Construimos sobre plataformas probadas, asegurando rendimiento, escalabilidad y compatibilidad cross-platform para despliegues empresariales.',
+                why_title: '¿Por qué ALteroids?',
+                why_desc: 'No somos solo desarrolladores; somos ingenieros y diseñadores de procesos enfocados en el ROI (Retorno de Inversión) de las empresas B2B. Llevamos la disrupción a entornos críticos asegurando estabilidad y seguridad.',
+                why_b1: 'Especialistas en industria médica y pesada.',
+                why_b2: 'Integración nativa con sistemas ERP y SCADA.',
+                why_b3: 'Modelado 3D CAD optimizado para bajo consumo GPU.',
+                budget_title: 'Hablemos de tu Proyecto',
+                budget_subtitle: 'Recibe un presupuesto detallado adaptado a las necesidades de tu industria.',
+                form_name: 'Nombre completo',
+                form_name_ph: 'Tu nombre',
+                form_email: 'Email profesional',
+                form_email_ph: 'tu@empresa.com',
+                form_company: 'Empresa',
+                form_company_ph: 'Nombre de tu empresa',
+                form_solution: 'Solución de interés',
+                opt_vr: 'Formación en Realidad Virtual',
+                opt_ar: 'Asistencia en Realidad Aumentada',
+                opt_holo: 'Displays Holográficos',
+                opt_dt: 'Gemelos Digitales',
+                opt_other: 'Otro',
+                form_desc: 'Descripción del proyecto',
+                form_desc_ph: 'Explícanos brevemente tus objetivos técnicos y operativos...',
+                form_copy: 'Deseo recibir una copia y estimación de presupuesto en mi email',
+                form_submit: 'Solicitar Presupuesto',
+                form_sending: 'Enviando...',
+                form_ok: '¡Solicitud enviada correctamente! Revisa tu correo (si marcaste la casilla) o te contactaremos en breve.',
+                form_err: 'Hubo un error al enviar el formulario. Por favor, inténtalo más tarde.',
+                form_conn_err: 'Error de conexión. Revisa tu internet o intenta de nuevo más tarde.',
+                footer_rights: '© 2026 ALteroids. Todos los derechos reservados.'
+            },
+            en: {
+                page_title: 'ALteroids | Deep Tech & Immersive Reality',
+                nav_shift: 'The Shift',
+                nav_products: 'Products',
+                nav_use_cases: 'Use Cases',
+                nav_tech: 'Technology',
+                nav_market: 'Market',
+                nav_contact: 'Contact Us',
+                hero_title: 'Deep Tech Built For Reality.',
+                hero_subtitle: 'Unify AR, VR, and Holography workflows into a structured, enterprise platform designed for reliability and performance.',
+                hero_cta_budget: 'Calculate Budget',
+                hero_cta_products: 'Explore Products',
+                trusted_title: 'Trusted By',
+                trusted_subtitle: 'Industry leaders already transforming their operations with ALteroids.',
+                shift_title: 'The Immersive Shift',
+                shift_challenge_title: 'The Industry Challenge',
+                shift_challenge_desc: 'Modern enterprises face costly training processes, complex remote maintenance, and the need to visualize critical data in real time. Traditional methods are no longer enough to stay competitive in a digitalized environment.',
+                shift_solution_title: 'The ALteroids Solution',
+                shift_solution_desc: 'We build end-to-end Extended Reality (XR) and Digital Twin solutions that reduce errors, accelerate learning curves, and optimize mission-critical operations in demanding sectors such as healthcare and heavy industry.',
+                shift_b1: 'Lower operational costs',
+                shift_b2: 'Higher knowledge retention',
+                shift_b3: 'Real-time remote interventions',
+                products_title: 'Core Products',
+                products_subtitle: 'Our suite of enterprise immersive products.',
+                prod1_title: 'Medical VR Simulators',
+                prod1_desc: 'High-fidelity virtual reality environments for surgical training, preoperative planning, and medical device familiarization.',
+                prod2_title: 'Holographic Displays',
+                prod2_desc: 'Interactive 3D holographic projection systems for retail, marketing, and spatial data visualization without glasses.',
+                prod3_title: 'Industrial AR Guidance',
+                prod3_desc: 'Augmented reality overlays for complex assembly, remote assistance, and real-time machine diagnostics.',
+                prod4_title: 'Digital Twins',
+                prod4_desc: 'Real-time virtual replicas of physical assets, smart cities, and factories to monitor performance and predict failures.',
+                prod5_title: 'Interactive Marketing',
+                prod5_desc: 'Next-generation advertising campaigns powered by spatial computing to engage users with hyper-realistic 3D products.',
+                prod6_title: 'AI Environments',
+                prod6_desc: 'Smart virtual spaces that adapt dynamically using artificial intelligence, ideal for spatial analytics and intelligent training.',
+                uc_title: 'Industry Use Cases',
+                uc_subtitle: 'Featured projects and real-world success stories.',
+                uc_challenge_label: 'The Challenge',
+                uc_solution_label: 'Our Solution',
+                uc_benefits_label: 'Key Benefits',
+                uc1_title: 'Virtual Dialysis & Surgical Planning',
+                uc1_challenge: 'Training patients and medical staff on complex S3 dialysis machines required intensive physical machine time and carried risks from inexperienced operation.',
+                uc1_solution: 'We developed a Virtual Reality simulator where users interact with a 1:1 model of the machine, practicing the entire protocol in a safe environment.',
+                uc1_b1: '• 40% reduction in training time.',
+                uc1_b2: '• Zero risk for patients or equipment.',
+                uc1_b3: '• 24/7 accessibility with standalone VR headsets.',
+                uc2_title: 'AR Training & Assembly',
+                uc2_challenge: 'Variability on automotive and railway assembly lines caused costly human errors and a slow learning curve for new operators.',
+                uc2_solution: 'Deployment of Microsoft HoloLens to overlay step-by-step holographic instructions directly onto the engine or physical part being assembled.',
+                uc2_b1: '• Drastic reduction in assembly errors.',
+                uc2_b2: '• Hands-free operation throughout the entire shift.',
+                uc2_b3: '• Automatic traceability and validation.',
+                uc3_title: 'AI Remote Monitoring',
+                uc3_challenge: 'Maintaining critical infrastructure (solar plants, wind turbines) required constant expert travel for routine inspections.',
+                uc3_solution: 'IoT-powered Digital Twins monitored by Artificial Intelligence, accessible remotely in multi-user spatial environments.',
+                uc3_b1: '• Automated predictive maintenance.',
+                uc3_b2: '• Major savings in travel and field expenses.',
+                uc3_b3: '• Early detection of structural faults.',
+                uc4_title: 'Holographic Advertising',
+                uc4_challenge: 'Showcasing complex medical instrument catalogs in an engaging, detailed way at trade shows without transporting fragile or expensive physical prototypes.',
+                uc4_solution: 'Deployment of life-size 3D Holographic Displays where physicians can inspect surgical products from any angle without special glasses.',
+                uc4_b1: '• Guaranteed "Wow" factor at booths and events.',
+                uc4_b2: '• Full scalability of the digital catalog.',
+                uc4_b3: '• Hyper-realistic visualization with no wearables.',
+                tech_title: 'Technology',
+                tech_subtitle: 'We build on proven platforms, ensuring performance, scalability, and cross-platform compatibility for enterprise deployments.',
+                why_title: 'Why ALteroids?',
+                why_desc: 'We are not just developers; we are engineers and process designers focused on B2B ROI. We bring disruption to mission-critical environments while ensuring stability and security.',
+                why_b1: 'Specialists in medical and heavy industries.',
+                why_b2: 'Native integration with ERP and SCADA systems.',
+                why_b3: '3D CAD modeling optimized for low GPU consumption.',
+                budget_title: "Let's Talk About Your Project",
+                budget_subtitle: 'Receive a detailed estimate tailored to your industry needs.',
+                form_name: 'Full name',
+                form_name_ph: 'Your name',
+                form_email: 'Work email',
+                form_email_ph: 'you@company.com',
+                form_company: 'Company',
+                form_company_ph: 'Your company name',
+                form_solution: 'Solution of interest',
+                opt_vr: 'Virtual Reality Training',
+                opt_ar: 'Augmented Reality Guidance',
+                opt_holo: 'Holographic Displays',
+                opt_dt: 'Digital Twins',
+                opt_other: 'Other',
+                form_desc: 'Project description',
+                form_desc_ph: 'Briefly describe your technical and operational goals...',
+                form_copy: 'I want to receive a copy and budget estimate by email',
+                form_submit: 'Request Quote',
+                form_sending: 'Sending...',
+                form_ok: 'Request sent successfully! Check your email (if checked) or we will contact you shortly.',
+                form_err: 'There was an error submitting the form. Please try again later.',
+                form_conn_err: 'Connection error. Check your internet connection or try again later.',
+                footer_rights: '© 2026 ALteroids. All rights reserved.'
+            }
+        };
+
+        let currentLang = localStorage.getItem('alteroids_lang') || (navigator.language && navigator.language.startsWith('en') ? 'en' : 'es');
+
+        function setLanguage(lang) {
+            currentLang = translations[lang] ? lang : 'es';
+            localStorage.setItem('alteroids_lang', currentLang);
+            document.documentElement.lang = currentLang;
+            const dict = translations[currentLang];
+            document.title = dict.page_title;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key] !== undefined) el.textContent = dict[key];
+            });
+            document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+                const key = el.getAttribute('data-i18n-placeholder');
+                if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
+            });
+
+            const btnEs = document.getElementById('lang-es');
+            const btnEn = document.getElementById('lang-en');
+            if (btnEs && btnEn) {
+                btnEs.className = 'px-2.5 py-1 rounded-full transition-colors ' + (currentLang === 'es' ? 'bg-white text-black' : 'text-gray-400 hover:text-white');
+                btnEn.className = 'px-2.5 py-1 rounded-full transition-colors ' + (currentLang === 'en' ? 'bg-white text-black' : 'text-gray-400 hover:text-white');
+            }
+        }
+
+        setLanguage(currentLang);
+    </script>
 
     <!-- Form Submit Script -->
     <script>
         document.getElementById('budgetForm').addEventListener('submit', async (e) => {
             e.preventDefault();
+            const dict = translations[currentLang] || translations.es;
             const btn = e.target.querySelector('button[type="submit"]');
-            const originalText = btn.innerText;
-            btn.innerText = 'Enviando...';
+            const originalText = dict.form_submit;
+            btn.innerText = dict.form_sending;
             btn.disabled = true;
 
             const data = {
@@ -626,14 +851,14 @@
                 });
 
                 if (response.ok) {
-                    alert('¡Solicitud enviada correctamente! Revisa tu correo (si marcaste la casilla) o te contactaremos en breve.');
+                    alert(dict.form_ok);
                     e.target.reset();
                 } else {
-                    alert('Hubo un error al enviar el formulario. Por favor, inténtalo más tarde.');
+                    alert(dict.form_err);
                 }
             } catch (error) {
                 console.error('Error:', error);
-                alert('Error de conexión. Revisa tu internet o intenta de nuevo más tarde.');
+                alert(dict.form_conn_err);
             } finally {
                 btn.innerText = originalText;
                 btn.disabled = false;
