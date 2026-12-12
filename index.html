@@ -79,7 +79,7 @@
                 <a href="#" class="flex items-center gap-3">
                     <img src="./assets/alteroids-logo.svg" alt="ALteroids" class="h-10 object-contain invert">
                 </a>
-                <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-400">
+                <div class="hidden md:flex items-center space-x-6 lg:space-x-8 text-sm font-medium text-gray-400">
                     <a href="#the-shift" data-i18n="nav_shift" class="hover:text-white transition-colors">El Cambio</a>
                     <a href="#products" data-i18n="nav_products" class="hover:text-white transition-colors">Productos</a>
                     <a href="#use-cases" data-i18n="nav_use_cases" class="hover:text-white transition-colors">Casos de Uso</a>
@@ -101,13 +101,13 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden min-h-[90vh] flex items-center">
-        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10 w-full">
-            <div class="max-w-2xl">
-                <h1 data-i18n="hero_title" class="text-5xl lg:text-[5.5rem] font-semibold tracking-tight leading-[1.05] mb-6">
+    <section class="relative pt-28 pb-16 lg:pt-32 lg:pb-20 overflow-hidden min-h-[82vh] flex items-center">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12 items-center relative z-10 w-full">
+            <div class="max-w-xl">
+                <h1 data-i18n="hero_title" class="text-4xl sm:text-5xl xl:text-[4.5rem] font-semibold tracking-tight leading-[1.08] mb-6">
                     Deep Tech Construida Para la Realidad.
                 </h1>
-                <p data-i18n="hero_subtitle" class="text-xl text-gray-400 mb-10 leading-relaxed font-light">
+                <p data-i18n="hero_subtitle" class="text-lg lg:text-xl text-gray-400 mb-8 leading-relaxed font-light">
                     Unifica flujos de trabajo de AR, VR y Holografía en una plataforma empresarial estructurada, diseñada para ofrecer fiabilidad y rendimiento.
                 </p>
                 <div class="flex flex-wrap gap-4">
@@ -120,15 +120,13 @@
                         Explorar Productos
                     </a>
                 </div>
-
-
             </div>
 
-            <div class="relative h-[380px] sm:h-[480px] lg:h-[700px] lg:scale-110 lg:translate-x-10">
+            <div class="relative h-[320px] sm:h-[400px] md:h-[440px] lg:h-[520px] w-full flex items-center justify-center">
                 <img src="./vr_holo_hero_1782749920574.webp" alt="Spatial Computing Hologram"
                     fetchpriority="high" decoding="async"
-                    class="absolute inset-0 w-full h-full object-cover rounded-3xl opacity-90 shadow-2xl"
-                    style="mask-image: linear-gradient(to left, black 60%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 60%, transparent 100%);">
+                    class="w-full h-full object-cover object-center rounded-3xl opacity-90 shadow-2xl"
+                    style="mask-image: linear-gradient(to left, black 65%, transparent 100%); -webkit-mask-image: linear-gradient(to left, black 65%, transparent 100%);">
             </div>
         </div>
     </section>
